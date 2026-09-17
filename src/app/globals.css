@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ground: #F2F3F5;
+  --color-ink: #1D2125;
+  --color-soft: #5B636B;
+  --color-line: #D9DDE1;
+  --color-brass: #9A6A12;
+  --color-brass-light: #F6E9CC;
+  --color-ok: #1F7A4A;
+  --color-danger: #B3261E;
+  --font-sans: var(--font-hanken), system-ui, sans-serif;
+}
+
+body {
+  background: var(--color-ground);
+  color: var(--color-ink);
+}
+
+.field {
+  @apply w-full rounded-md border border-line bg-white px-3 py-2 text-[15px] outline-none focus:border-ink focus:ring-2 focus:ring-brass/30;
+}
+
+.label {
+  @apply mb-1 block text-sm font-medium text-ink;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-md bg-ink px-4 py-2 text-[15px] font-semibold text-white transition-colors hover:bg-black disabled:cursor-default disabled:opacity-60;
+}
+
+.btn-quiet {
+  @apply inline-flex items-center justify-center rounded-md border border-line bg-white px-3 py-1.5 text-sm font-medium text-ink transition-colors hover:border-ink disabled:opacity-60;
+}
+
+.card {
+  @apply rounded-lg border border-line bg-white;
+}
