@@ -2,7 +2,7 @@
 
 Sistema de agendamento online para barbearias. O cliente marca pelo link da barbearia, sem precisar de conta, e o barbeiro acompanha a agenda num painel com login.
 
-Site: https://agenda-barbearia.vercel.app
+Site: https://agenda-barbearia-navalha.vercel.app
 
 Na página inicial tem o botão **Entrar na demonstração**, que abre o painel da Barbearia Navalha (dados de exemplo). A página do cliente dela é `/b/navalha`. Os dados da demonstração voltam ao original todo dia às 3h.
 
