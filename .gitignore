@@ -1,0 +1,21 @@
+/node_modules
+/.next/
+/out/
+/build
+/coverage
+
+.DS_Store
+*.pem
+npm-debug.log*
+
+.env*
+!.env.example
+
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+
+# gerados automaticamente pelo next dev quando detecta um assistente
+AGENTS.md
+CLAUDE.md
+.claude/
